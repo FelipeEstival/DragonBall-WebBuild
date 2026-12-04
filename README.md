@@ -26,6 +26,8 @@ Depois, abra [http://localhost:8000](http://localhost:8000) no navegador.
 - `Build/` — arquivos da build compilada (`.data`, `.wasm`, `.framework.js` e `.loader.js`) sem compressão prévia para compatibilidade com o GitHub Pages.
 - `TemplateData/` — estilos e recursos visuais da tela de carregamento.
 
-## Aviso
+## Repositório do projeto Unity
 
-Este é um projeto estritamente **acadêmico** e sem fins lucrativos. *Dragon Ball* e seus personagens são marcas registradas de seus respectivos proprietários.
+O código-fonte e o projeto completo da Unity estão disponíveis em:
+
+**[https://github.com/FelipeEstival/DragonBall-Unity-2d](https://github.com/FelipeEstival/DragonBall-Unity-2d)**
